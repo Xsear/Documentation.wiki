@@ -2,9 +2,6 @@ The **I**nteractive **D**is**A**ssembler (IDA) is a Windows, Linux or Mac OS X h
 
 The commercial Hex-Rays Decompiler converts native processor code into a human readable C-like pseudocode text and makes IDA itself a lot more powerful.
 
-- [IDA Website](https://www.hex-rays.com/products/ida/index.shtml)
-- [Hex-Rays Decompiler Website](https://www.hex-rays.com/products/decompiler/index.shtml)
-
 ## Resources
 
 - [The Basics of IDA Pro](https://resources.infosecinstitute.com/basics-of-ida-pro-2/)
@@ -23,3 +20,8 @@ Places structure defs, names, labels, and comments to make more sense of class a
 Lists found RTTI structures and C++ classes in a window for browsing.
 
 [Sourceforge](https://sourceforge.net/projects/classinformer/) | [GitHub](https://github.com/ecx86/classinformer-ida7)
+
+## References
+
+- [IDA Website](https://www.hex-rays.com/products/ida/index.shtml)
+- [Hex-Rays Decompiler Website](https://www.hex-rays.com/products/decompiler/index.shtml)
