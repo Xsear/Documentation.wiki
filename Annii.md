@@ -1,5 +1,3 @@
-# Annii
-
 **Annii** is a viewer, editor and converter for the R5A UI animation format and was written by Arkii.
 
 ![Annii](https://i.imgur.com/crET2gQ.png)
