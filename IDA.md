@@ -5,6 +5,10 @@ The commercial Hex-Rays Decompiler converts native processor code into a human r
 - [IDA Website](https://www.hex-rays.com/products/ida/index.shtml)
 - [Hex-Rays Decompiler Website](https://www.hex-rays.com/products/decompiler/index.shtml)
 
+## Resources
+
+- [The Basics of IDA Pro](https://resources.infosecinstitute.com/basics-of-ida-pro-2/)
+
 ## Useful Plugins
 
 ### IDA Patcher
