@@ -5,3 +5,7 @@
 ## Resources
 
 - [Subreddit](https://www.reddit.com/r/ghidra/)
+
+## Useful Plugins
+
+*TBD*
