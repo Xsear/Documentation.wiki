@@ -6,9 +6,9 @@
 
 ## Gameplay
 
-* [[Arcporter]]
-* [[NSRViewer]]
-* [[SDBrowser]]
+* [Arcporter](https://github.com/themeldingwars/Arcporter)
+* [NSRViewer](https://github.com/themeldingwars/NSRViewer)
+* [SDBrowser](https://github.com/themeldingwars/SDBrowser)
 
 ## General
 
