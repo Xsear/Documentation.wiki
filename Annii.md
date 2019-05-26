@@ -22,3 +22,7 @@
 * In free cam mode use W,A,S,D to move and right click and drag on the preview window to change where your looking.
 * For free cam mode change `Camera->Orthographic` to false, other wise the camera will not appear to move.
 * To preview a texture on the model set the render mode to textured or wire frame shaded, then drag a texture on to the window.
+
+## Downloads
+
+*SOON*
