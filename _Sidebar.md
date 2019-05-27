@@ -1,5 +1,6 @@
 - [[API]]
 - [[Formats]]
+- [[Notes]]
 - [[Protocols]]
 - [[Tools]]
     - [Audio](https://github.com/themeldingwars/Documentation/wiki/Tools#audio)
