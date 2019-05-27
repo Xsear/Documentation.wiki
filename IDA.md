@@ -12,7 +12,7 @@ The commercial Hex-Rays Decompiler converts native processor code into a human r
 
 IDA Patcher is a plugin for Hex-Ray's IDA Pro disassembler designed to enhance IDA's ability to patch binary files and memory. The plugin is useful for tasks related to malware analysis, exploit development as well as bug patching. IDA Patcher blends into the standard IDA user interface through the addition of a subview and several menu items.
 
-[Website](https://thesprawl.org/projects/ida-patcher/)
+[GitHub (mirror)](https://github.com/iphelix/ida-patcher)
 
 ### ClassInformer
 
