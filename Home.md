@@ -8,5 +8,6 @@ Documentation for a specific tool can be found in the tools' own wiki pages, but
 
 - [[API]]
 - [[Formats]]
+- [[Notes]]
 - [[Protocols]]
 - [[Tools]]
