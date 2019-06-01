@@ -22,7 +22,7 @@
 
 ## Networking
 
-* [[Network Scripts]]
+* [[netscripts]]
 * [[Splitii]]
 * [[Wireshark Generic Dissector]]
 
