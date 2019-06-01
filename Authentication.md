@@ -4,7 +4,7 @@ For web calls to the backend the Firefall client has setup a custom protocol for
 
 ## Auth v1
 
-Original notes from the Something Awful forums around 2010:
+Original notes from the [Something Awful](https://forums.somethingawful.com/showthread.php?threadid=3539651&userid=0&perpage=40&pagenumber=17#post414292197) forums around 2010:
 
 ```
 Firefall authenticates a message using the session_id and a token as far as I can tell.
