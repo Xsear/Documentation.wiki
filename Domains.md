@@ -10,7 +10,7 @@ Most likely an incomplete list of domains Red 5 Studios used during the lifetime
 - r5internal.com
 - r5external.com
 - r5test.com
-- r5s.com (e.g. used for bug reporting with Fury: http://fury.us.r5s.com/red5/xmlrpc/fogbugz.php))
+- r5s.com (e.g. used for bug reporting with [Fury](http://fury.us.r5s.com/red5/xmlrpc/fogbugz.php))
 
 ## The9
 
