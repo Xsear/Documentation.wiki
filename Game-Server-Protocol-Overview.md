@@ -733,7 +733,7 @@ If a message sent in this channel get too long and needs to be split it will ins
 Channel 3 is much like channel 2 but unreliable.
 
 # Packet parsing overview diagram
-![](https://raw.githubusercontent.com/themeldingwars/Documentation/master/Networking/Diagrams/Firefall%20Network%20Proto.png)
+[![](https://raw.githubusercontent.com/themeldingwars/Documentation/master/Networking/Diagrams/Firefall%20Network%20Proto.png)](https://raw.githubusercontent.com/themeldingwars/Documentation/master/Networking/Diagrams/Firefall%20Network%20Proto.png)
 
 
 # Todos and whats next:
