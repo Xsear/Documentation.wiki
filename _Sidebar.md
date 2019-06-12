@@ -2,6 +2,7 @@
 - [[Formats]]
 - [[Notes]]
 - [[Protocols]]
+    - [Game Server Protocol Overview](https://github.com/themeldingwars/Documentation/wiki/Game-Server-Protocol-Overview)
 - [[Tools]]
     - [Audio](https://github.com/themeldingwars/Documentation/wiki/Tools#audio)
     - [Gameplay](https://github.com/themeldingwars/Documentation/wiki/Tools#gameplay)
