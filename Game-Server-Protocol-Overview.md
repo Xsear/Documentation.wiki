@@ -39,7 +39,7 @@ The data is in ``Big Endian``
 Now that the client knows where to connect it has to establish a connection with that game server.
 This is all done over UDP and the game uses a custom networking protocol over UDP for reliability when it is deemed necessary. 
 The command format for these handshake messages is:
-```
+```cpp
 [uint]         [char[4]] 
 ----------     -----------
 SocketID        Id for msg    
@@ -51,7 +51,7 @@ The first packet that the client sends a ``POKE`` message to the server to start
 (You can use ``matrix_connectiontest ip`` in the console to test the handshaking and a simple connection)
 
 The flow is
-```
+```cpp
 [Client]          [Server]
 POKE        ->
             <-     HEHE
@@ -62,7 +62,7 @@ KISS        ->
 
 Below are the packets send and received as part of the handshake.
 ### POKE (Client)
-```
+```cpp
 [uint]         [char[4]]      [uint]
 ----------     -----------    ----------------
 SocketID        Id for msg    Protocol Version
@@ -70,7 +70,7 @@ SocketID        Id for msg    Protocol Version
 ```
 
 ### HEHE (Server)
-```
+```cpp
 [uint]         [char[4]]      [uint]
 ----------     -----------    ----------------
 SocketID        Id for msg    SocketID
@@ -78,7 +78,7 @@ SocketID        Id for msg    SocketID
 ```
 
 ### KISS (Client)
-```
+```cpp
 [uint]         [char[4]]      [uint]              [ushort]
 ----------     -----------    ----------------    ----------------
 SocketID        Id for msg    SocketID            Streaming Protcol
@@ -86,7 +86,7 @@ SocketID        Id for msg    SocketID            Streaming Protcol
 ```
 
 ### HUGG (Server)
-```
+```cpp
 [uint]         [char[4]]      [ushort]            [ushort]
 ----------     -----------    ----------------    ----------------
 SocketID        Id for msg    SequenceStart       GameServerPort
@@ -94,7 +94,7 @@ SocketID        Id for msg    SequenceStart       GameServerPort
 ```
 
 ### ABRT
-```
+```cpp
 [uint]         [char[4]] 
 ----------     ----------- 
 SocketID        Id for msg  
@@ -108,7 +108,7 @@ After a successful handshake the client will then start to communicate to the ga
 All packets to and from the server start with a `uint` for the socket id that was assigned from the handshake. (Again if the id is 0 is a matrix handshake message).
 
 Below is the packet header:
-```
+```cpp
 [uint]         [2bits]      [2bits]         [1bit]         [11bits] 
 ----------     ---------    ------------    ------------    ------------ 
 SocketID       Channel      Resend Count    Is Splitted     Length
@@ -136,7 +136,7 @@ The sequence number is per channel and per direction. eg sending on channel 1 wi
 ### Channel 1 and 2
 Since these are both reliable channels we need to check the `Resend Count`, if this is greater than 0 than we need to xor the data to get the correct values. and ofc its not a static value to xor against, we use the `Resend Count` to index a preset list of xor values.
 Below is the list of xor values to use.
-```
+```csharp
 byte[] xors = new byte[] { 0x00, 0xFF, 0xCC, 0xAA };
 ```
 eg if the `Resend Count` is 1 then we would XOR all the data after the  `Sequence Number` with 0xFF (``xors[Resend Count]``)
@@ -144,7 +144,7 @@ eg if the `Resend Count` is 1 then we would XOR all the data after the  `Sequenc
 
 ### Channel 2 and 3
 The next part of the header is common for both of these channels.
-```
+```cpp
 [byte]           [byte[6]]    [byte] 
 -------------    ---------    ------------
 Controller ID    Entiy ID     Msg ID
@@ -669,7 +669,7 @@ Channel 1 just adds a `byte` for the message id after the previous header and ev
 These packets seem to be for the more abstarct game functions that don't directly relate to in world entitys.
 
 Below is the packet names for each known packet:
-<details><summary>Channel 1 Packet ids to names</<summary>
+<details><summary>Channel 1 Packet ids to names</summary>
 
 ```cpp
 17    matrix_fury::Login
